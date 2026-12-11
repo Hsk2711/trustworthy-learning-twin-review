@@ -1,0 +1,12 @@
+{
+  "title": "Trustworthy Adaptive Game-Based Learning: review materials (search strategy, records and screening data)",
+  "upload_type": "dataset",
+  "description": "Search strings, Crossref search records, title-screening decisions and the list of cited studies with evidence tiers for the critical review 'Trustworthy Adaptive Game-Based Learning: A Critical Review of Learner Modelling, Explainable AI, Privacy-Preserving Analytics and Verifiable Credentials'.",
+  "creators": [
+    {"name": "Kakkengal, Lubna", "affiliation": "Emirates National School, Dubai, United Arab Emirates"},
+    {"name": "Kiliyamparambil, Hassankutty", "affiliation": "Ministry of Education, United Arab Emirates", "orcid": "0009-0008-9335-994X"}
+  ],
+  "license": "cc-by-4.0",
+  "access_right": "open",
+  "keywords": ["adaptive game-based learning", "learner modelling", "explainable AI", "federated learning", "verifiable credentials", "learning analytics"]
+}
