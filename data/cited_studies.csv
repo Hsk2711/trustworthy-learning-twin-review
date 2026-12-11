@@ -1,0 +1,74 @@
+key,title,year,venue,doi_or_url,evidence_tier
+Abadi2016,Deep Learning with Differential Privacy,2016,Proceedings of the 2016 ACM SIGSAC Conference on Computer and Communications Security,10.1145/2976749.2978318,background/context
+Abdi2020,Complementing educational recommender systems with open learner models,2020,Proceedings of the Tenth International Conference on Learning Analytics & Knowledge,10.1145/3375462.3375520,background/context
+Alammary2019,Blockchain-Based Applications in Education: A Systematic Review,2019,Applied Sciences,10.3390/app9122400,background/context
+Androulaki2018,Hyperledger Fabric: A Distributed Operating System for Permissioned Blockchains,2018,Proceedings of the Thirteenth EuroSys Conference,10.1145/3190508.3190538,background/context
+Bock2025,"Learner models: design, components, structure, and modelling",2025,User Modeling and User-Adapted Interaction,10.1007/s11257-025-09434-4,background/context
+Bonawitz2017,Practical Secure Aggregation for Privacy-Preserving Machine Learning,2017,Proceedings of the 2017 ACM SIGSAC Conference on Computer and Communications Security,10.1145/3133956.3133982,background/context
+Brusilovsky2024,"AI in Education, Learner Control, and Human-AI Collaboration",2024,International Journal of Artificial Intelligence in Education,10.1007/s40593-023-00356-z,background/context
+Bull2016,"SMILI: a Framework for Interfaces to Learning Data in Open Learner Models, Learning Analytics and Related Fields",2016,International Journal of Artificial Intelligence in Education,10.1007/s40593-015-0090-8,background/context
+Chiotaki2023,Adaptive game-based learning in education: a systematic review,2023,Frontiers in Computer Science,10.3389/fcomp.2023.1062350,background/context
+Chu2022,Mitigating Biases in Student Performance Prediction via Attention-Based Personalized Federated Learning,2022,Proceedings of the 31st ACM International Conference on Information & Knowledge Management,10.1145/3511808.3557108,Tier 2
+Clark2016,"Digital Games, Design, and Learning: A Systematic Review and Meta-Analysis",2016,Review of Educational Research,10.3102/0034654315582065,background/context
+Conati2021,Toward personalized XAI: A case study in intelligent tutoring systems,2021,Artificial Intelligence,10.1016/j.artint.2021.103503,Tier 1
+Corbett1995,Knowledge tracing: Modeling the acquisition of procedural knowledge,1995,User Modelling and User-Adapted Interaction,10.1007/BF01099821,background/context
+Debeer2021,The effect of adaptivity in digital learning technologies. Modelling learning efficiency using data from an educational game,2021,British Journal of Educational Technology,10.1111/bjet.13103,Tier 1
+DelgadoVonEitzen2021,Blockchain Applications in Education: A Systematic Literature Review,2021,Applied Sciences,10.3390/app112411811,background/context
+Demedts2024,The effectiveness of explanatory adaptive feedback within a digital educational game to enhance fraction understanding,2024,Learning and Instruction,10.1016/j.learninstruc.2024.101976,Tier 1
+Drachsler2016,Privacy and Analytics: It's a DELICATE Issue. A Checklist for Trusted Learning Analytics,2016,Proceedings of the Sixth International Conference on Learning Analytics & Knowledge - LAK '16,10.1145/2883851.2883893,background/context
+Faber2024,"Effects of adaptive scaffolding on performance, cognitive load and engagement in game-based learning: a randomized controlled trial",2024,BMC Medical Education,10.1186/s12909-024-05698-3,Tier 1
+FeldmanMaggor2025,The Impact of Explainable AI on Teachers’ Trust and Acceptance of AI EdTech Recommendations: The Power of Domain-specific Explanations,2025,International Journal of Artificial Intelligence in Education,10.1007/s40593-025-00486-6,Tier 1
+Finck2018,Blockchains and Data Protection in the European Union,2018,European Data Protection Law Review,10.21552/edpl/2018/1/6,background/context
+Geden2021,Predictive Student Modeling in Game-Based Learning Environments with Word Embedding Representations of Reflection,2021,International Journal of Artificial Intelligence in Education,10.1007/s40593-020-00220-4,Tier 1/2
+Grech2021,"Blockchain, Self-Sovereign Identity and Digital Credentials: Promise Versus Praxis in Education",2021,Frontiers in Blockchain,10.3389/fbloc.2021.616779,background/context
+Hawashin2025,Using GenAI and blockchain for enhanced user experience in Metaverse-based therapy sessions,2025,Computers in Human Behavior Reports,10.1016/j.chbr.2025.100754,background/context
+Hoff2015,Trust in Automation: Integrating Empirical Evidence on Factors That Influence Trust,2015,Human Factors: The Journal of the Human Factors and Ergonomics Society,10.1177/0018720814547570,background/context
+Hooshyar2021,From Gaming to Computational Thinking: An Adaptive Educational Computer Game-Based Learning Approach,2021,Journal of Educational Computing Research,10.1177/0735633120965919,Tier 1
+Hooshyar2022,GameDKT: Deep knowledge tracing in educational games,2022,Expert Systems with Applications,10.1016/j.eswa.2022.116670,background/context
+Hooshyar2026,Why Large Language Models Alone Fall Short for Responsible Learner Modeling in K–12 Tutoring: A Case Study,2026,IEEE Access,10.1109/access.2026.3701047,Tier 2
+Kabashkin2025,AI-Based Digital Twins of Students: A New Paradigm for Competency-Oriented Learning Transformation,2025,Information,10.3390/info16100846,background/context
+Kairouz2021,Advances and Open Problems in Federated Learning,2021,Foundations and Trends in Machine Learning,10.1561/2200000083,background/context
+Khosravi2022,Explainable Artificial Intelligence in education,2022,Computers and Education: Artificial Intelligence,10.1016/j.caeai.2022.100074,background/context
+Kizilcec2016,How Much Information? Effects of Transparency on Trust in an Algorithmic Interface,2016,Proceedings of the 2016 CHI Conference on Human Factors in Computing Systems,10.1145/2858036.2858402,background/context
+Leitner2023,Designing Game-Based Learning for High School Artificial Intelligence Education,2023,International Journal of Artificial Intelligence in Education,10.1007/s40593-022-00327-w,background/context
+Liu2020,Integrating adaptivity in educational games: a combined bibliometric analysis and meta-analysis review,2020,Educational Technology Research and Development,10.1007/s11423-020-09791-4,background/context
+Long2020,What is AI Literacy? Competencies and Design Considerations,2020,Proceedings of the 2020 CHI Conference on Human Factors in Computing Systems,10.1145/3313831.3376727,background/context
+Lu2025,Game-Based Learning Prediction Model Construction: Towards Validated Stealth Assessment Implementation,2025,Journal of Learning Analytics,10.18608/jla.2025.8105,background/context
+Mayer1995,An Integrative Model of Organizational Trust,1995,The Academy of Management Review,10.5465/amr.1995.9508080335,background/context
+Melis2019,Exploiting Unintended Feature Leakage in Collaborative Learning,2019,2019 IEEE Symposium on Security and Privacy (SP),10.1109/SP.2019.00029,background/context
+Min2020,DeepStealth: Game-Based Learning Stealth Assessment With Deep Neural Networks,2020,IEEE Transactions on Learning Technologies,10.1109/TLT.2019.2922356,Tier 1/2
+Mohammad2022,Challenges of Using Blockchain in the Education Sector: A Literature Review,2022,Applied Sciences,10.3390/app12136380,background/context
+Musamih2024,Enhancing claustrophobia exposure therapy: A blockchain and NFT-enabled metaverse approach,2024,Computers in Human Behavior,10.1016/j.chb.2024.108364,Tier 3
+Nazaretsky2022,Teachers' trust in AI-powered educational technology and a professional development program to improve it,2022,British Journal of Educational Technology,10.1111/bjet.13232,background/context
+Ng2021,Conceptualizing AI literacy: An exploratory review,2021,Computers and Education: Artificial Intelligence,10.1016/j.caeai.2021.100041,background/context
+Ninaus2021,A Systematic Literature Review of Analytics for Adaptivity Within Educational Video Games,2021,Frontiers in Education,10.3389/feduc.2020.611072,background/context
+Ooge2022,Explaining Recommendations in E-Learning: Effects on Adolescents' Trust,2022,27th International Conference on Intelligent User Interfaces,10.1145/3490099.3511140,Tier 1
+Ooge2023,Steering Recommendations and Visualising Its Impact: Effects on Adolescents’ Trust in E-Learning Platforms,2023,Proceedings of the 28th International Conference on Intelligent User Interfaces,10.1145/3581641.3584046,Tier 1
+Ouf2025,A blockchain based deep learning framework for a smart learning environment,2025,Scientific Reports,10.1038/s41598-025-03688-z,Tier 2
+Pardo2014,Ethical and privacy principles for learning analytics,2014,British Journal of Educational Technology,10.1111/bjet.12152,background/context
+Priya2022,ML-Quest : a game for introducing machine learning concepts to K-12 students,2024,Interactive Learning Environments,10.1080/10494820.2022.2084115,background/context
+Rasheed2023,Integrating Blockchain Technology into a University Graduation System,2023,Trends in Higher Education,10.3390/higheredu2030031,background/context
+Razzaq2026,Can Blockchain Decentralize Education? A Systematic Review of Challenges and Pathways,2026,IET Software,10.1049/sfw2/5556408,background/context
+Reyes2018,“Won’t Somebody Think of the Children?” Examining COPPA Compliance at Scale,2018,Proceedings on Privacy Enhancing Technologies,10.1515/popets-2018-0021,background/context
+Sanusi2022,A systematic review of teaching and learning machine learning in K-12 education,2023,Education and Information Technologies,10.1007/s10639-022-11416-7,background/context
+Shankar2026,A Privacy-Preserving Federated Digital Twin Educational Metaverse Framework for Secure Personalized Learning,2026,2026 International Conference on Modern Sustainable Systems (CMSS),10.1109/cmss69636.2026.11688253,Tier 2/3
+Shute2016,Measuring problem solving skills via stealth assessment in an engaging video game,2016,Computers in Human Behavior,10.1016/j.chb.2016.05.047,background/context
+Shute2020,"Maximizing learning without sacrificing the fun: Stealth assessment, adaptivity and learning supports in educational games",2021,Journal of Computer Assisted Learning,10.1111/jcal.12473,Tier 1
+Swamy2025,iLLuMinaTE: An LLM-XAI Framework Leveraging Social Science Explanation Theories Towards Actionable Student Performance Feedback,2025,Proceedings of the AAAI Conference on Artificial Intelligence,10.1609/aaai.v39i27.35065,Tier 1/2
+Turkanovic2018,EduCTX: A Blockchain-Based Higher Education Credit Platform,2018,IEEE Access,10.1109/ACCESS.2018.2789929,background/context
+Vanbecelaere2020a,The effectiveness of adaptive versus non-adaptive learning with digital educational games,2020,Journal of Computer Assisted Learning,10.1111/jcal.12416,Tier 1
+Vanbecelaere2020b,"The effectiveness of an adaptive digital educational game for the training of early numerical abilities in terms of cognitive, noncognitive and efficiency outcomes",2021,British Journal of Educational Technology,10.1111/bjet.12957,Tier 1
+Viberg2024,What Explains Teachers’ Trust in AI in Education Across Six Countries?,2025,International Journal of Artificial Intelligence in Education,10.1007/s40593-024-00433-x,Tier 1
+Wagan2023,Artificial Intelligence-Enabled Game-Based Learning and Quality of Experience: A Novel and Secure Framework (B-AIQoE),2023,Sustainability,10.3390/su15065362,Tier 3
+Wang2025,A Meta-Analysis of Moderators of the Effects of Technology-Enhanced Adaptive Learning on Primary and Secondary Students' Learning Outcomes,2026,Journal of Computer Assisted Learning,10.1002/jcal.70168,background/context
+Wouters2013,A meta-analysis of the cognitive and motivational effects of serious games.,2013,Journal of Educational Psychology,10.1037/a0031311,background/context
+Wu2021,Federated Deep Knowledge Tracing,2021,Proceedings of the 14th ACM International Conference on Web Search and Data Mining,10.1145/3437963.3441747,Tier 2
+vanHaastrecht2024,Federated Learning Analytics: Investigating the Privacy-Performance Trade-Off in Machine Learning for Educational Analytics,2024,Lecture Notes in Computer Science,10.1007/978-3-031-64299-9_5,Tier 2
+Zammit2022,Learn to Machine Learn via Games in the Classroom,2022,Frontiers in Education,10.3389/feduc.2022.913530,background/context
+Kabir2025,On the Practicality of Differential Privacy for Knowledge Tracing,2025,"Proceedings of the 18th International Conference on Educational Data Mining (EDM 2025), Posters and Demos",10.5281/zenodo.15870248,Tier 2
+OB3,"Open Badges Specification, Version 3.0",2024,,https://www.imsglobal.org/spec/ob/v3p0,background/context
+W3CVC2,"Verifiable Credentials Data Model v2.0, W3C Recommendation",2025,,https://www.w3.org/TR/vc-data-model-2.0/,background/context
+Wang2023ARIN,Design and Implementation of an Educational Game for Teaching Artificial Intelligence to High School Students,2023,Proceedings of the 31st International Conference on Computers in Education (ICCE),https://par.nsf.gov/servlets/purl/10440093,Tier 1
+Hilke2025,Breakable Machine: A K-12 Classroom Game for Transformative AI Literacy Through Spoofing and eXplainable AI (XAI),2025,arXiv preprint arXiv:2508.14201,10.48550/arXiv.2508.14201,Tier 3
+HooshyarNS2026,Neural-Symbolic Knowledge Tracing: Injecting Educational Knowledge into Deep Learning for Responsible Learner Modelling,2026,arXiv preprint arXiv:2604.08263,10.48550/arXiv.2604.08263,background/context
+Grant2009,A typology of reviews: an analysis of 14 review types and associated methodologies,2009,Health Information & Libraries Journal,10.1111/j.1471-1842.2009.00848.x,background/context

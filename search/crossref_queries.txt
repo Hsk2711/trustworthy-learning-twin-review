@@ -1,0 +1,82 @@
+# Crossref queries run 8-11 December 2026 (one per line)
+adaptive educational game blockchain
+adaptive educational game data protection
+adaptive educational game digital badges credentials
+adaptive educational game explainable
+adaptive educational game explanations transparency
+adaptive educational game federated learning
+adaptive educational game open learner model
+adaptive educational game privacy
+adaptive educational game trust
+adaptive learning blockchain
+adaptive learning blockchain K-12 students
+adaptive learning blockchain school
+adaptive learning blockchain secondary students
+adaptive learning data protection
+adaptive learning data protection K-12 students
+adaptive learning data protection school
+adaptive learning data protection secondary students
+adaptive learning digital badges credentials
+adaptive learning digital badges credentials K-12 students
+adaptive learning digital badges credentials school
+adaptive learning digital badges credentials secondary students
+adaptive learning explainable
+adaptive learning explainable K-12 students
+adaptive learning explainable school
+adaptive learning explainable secondary students
+adaptive learning explanations transparency
+adaptive learning explanations transparency K-12 students
+adaptive learning explanations transparency school
+adaptive learning explanations transparency secondary students
+adaptive learning federated learning
+adaptive learning federated learning K-12 students
+adaptive learning federated learning school
+adaptive learning federated learning secondary students
+adaptive learning open learner model
+adaptive learning open learner model K-12 students
+adaptive learning open learner model school
+adaptive learning open learner model secondary students
+adaptive learning privacy
+adaptive learning privacy K-12 students
+adaptive learning privacy school
+adaptive learning privacy secondary students
+adaptive learning trust
+adaptive learning trust K-12 students
+adaptive learning trust school
+adaptive learning trust secondary students
+intelligent tutoring system blockchain
+intelligent tutoring system data protection
+intelligent tutoring system digital badges credentials
+intelligent tutoring system explainable
+intelligent tutoring system explanations transparency
+intelligent tutoring system federated learning
+intelligent tutoring system open learner model
+intelligent tutoring system privacy
+intelligent tutoring system trust
+knowledge tracing blockchain
+knowledge tracing data protection
+knowledge tracing digital badges credentials
+knowledge tracing explainable
+knowledge tracing explanations transparency
+knowledge tracing federated learning
+knowledge tracing open learner model
+knowledge tracing privacy
+knowledge tracing trust
+learner model blockchain
+learner model data protection
+learner model digital badges credentials
+learner model explainable
+learner model explanations transparency
+learner model federated learning
+learner model open learner model
+learner model privacy
+learner model trust
+personalized learning system blockchain
+personalized learning system data protection
+personalized learning system digital badges credentials
+personalized learning system explainable
+personalized learning system explanations transparency
+personalized learning system federated learning
+personalized learning system open learner model
+personalized learning system privacy
+personalized learning system trust

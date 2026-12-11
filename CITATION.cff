@@ -1,0 +1,22 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "Trustworthy Adaptive Game-Based Learning: review materials (search strategy, records and screening data)"
+type: dataset
+authors:
+  - family-names: Kakkengal
+    given-names: Lubna
+    affiliation: "Emirates National School, Dubai, United Arab Emirates"
+  - family-names: Kiliyamparambil
+    given-names: Hassankutty
+    affiliation: "Ministry of Education, United Arab Emirates"
+    orcid: "https://orcid.org/0009-0008-9335-994X"
+version: "1.0.0"
+date-released: 2026-12-11
+license: CC-BY-4.0
+keywords:
+  - adaptive game-based learning
+  - learner modelling
+  - explainable AI
+  - federated learning
+  - verifiable credentials
+  - learning analytics
